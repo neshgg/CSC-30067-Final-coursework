@@ -1,0 +1,30 @@
+# Files/directories that will not be tracked by git
+
+# macOS
+.DS_Store
+
+# IDEs and editors (except the task that creates gitlog.txt)
+.vscode/*
+!.vscode/tasks.json
+.classpath
+.project
+.settings/
+
+# Java / Maven / Gradle build output
+target/
+build/
+.gradle/
+
+# Local Java version selection
+.java-version
+
+# Generated Java-modernisation logs
+.github/modernize/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Git log to upload to KLE (not part of the repository)
+gitlog.txt

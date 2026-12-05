@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Create gitlog.txt",
+      "detail": "Saves the log of your repository in gitlog.txt, to upload to KLE",
+      "type": "process",
+      "command": "git",
+      "args": ["log", "--date=iso", "--stat", "--output=gitlog.txt"],
+      "problemMatcher": []
+    }
+  ]
+}

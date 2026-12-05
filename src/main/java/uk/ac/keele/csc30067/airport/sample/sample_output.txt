@@ -1,0 +1,318 @@
+--- minute 0 ---
+  new arrival   KEE101   [sched   4, fuel  17, pax 205, gate 1]
+  new arrival   KEE102   [sched   0, fuel  22, pax 149, gate 0]
+  landing   [KEE101/f16 KEE102/f21]
+  departure []
+  landed        KEE101   [sched   4, fuel  16, pax 205, gate 1]
+  serviced      KEE101   [sched   4, fuel  16, pax 205, gate 1]
+--- minute 1 ---
+  landing   [KEE102/f20]
+  departure [KEE101/t34]
+  landed        KEE102   [sched   0, fuel  20, pax 149, gate 0]
+  serviced      KEE102   [sched   0, fuel  20, pax 149, gate 0]
+--- minute 2 ---
+  new arrival   KEE103   [sched   7, fuel  31, pax 125, gate 3]
+  new arrival   KEE104   [sched   4, fuel  14, pax 151, gate 0]
+  landing   [KEE103/f30 KEE104/f13]
+  departure [KEE101/t34 KEE102/t30]
+  landed        KEE103   [sched   7, fuel  30, pax 125, gate 3]
+  serviced      KEE103   [sched   7, fuel  30, pax 125, gate 3]
+--- minute 3 ---
+  landing   [KEE104/f12]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37]
+  landed        KEE104   [sched   4, fuel  12, pax 151, gate 0]
+  serviced      KEE104   [sched   4, fuel  12, pax 151, gate 0]
+--- minute 4 ---
+  new arrival   KEE105   [sched   9, fuel   7, pax 167, gate 3]
+  new arrival   KEE106   [sched   5, fuel  31, pax  86, gate 1]
+  landing   [KEE105/f6 KEE106/f30]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34]
+  landed        KEE105   [sched   9, fuel   6, pax 167, gate 3]
+  serviced      KEE105   [sched   9, fuel   6, pax 167, gate 3]
+--- minute 5 ---
+  landing   [KEE106/f29]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39]
+  landed        KEE106   [sched   5, fuel  29, pax  86, gate 1]
+  serviced      KEE106   [sched   5, fuel  29, pax  86, gate 1]
+--- minute 6 ---
+  new arrival   KEE107   [sched   7, fuel  13, pax 141, gate 0]
+  new arrival   KEE108   [sched  11, fuel  13, pax 243, gate 0]
+  landing   [KEE107/f12 KEE108/f12]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35]
+  landed        KEE107   [sched   7, fuel  12, pax 141, gate 0]
+  serviced      KEE107   [sched   7, fuel  12, pax 141, gate 0]
+--- minute 7 ---
+  landing   [KEE108/f11]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37]
+  landed        KEE108   [sched  11, fuel  11, pax 243, gate 0]
+  serviced      KEE108   [sched  11, fuel  11, pax 243, gate 0]
+--- minute 8 ---
+  landing   []
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41]
+--- minute 9 ---
+  new arrival   KEE109   [sched  10, fuel  39, pax  94, gate 1]
+  landing   [KEE109/f38]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41]
+  landed        KEE109   [sched  10, fuel  38, pax  94, gate 1]
+  serviced      KEE109   [sched  10, fuel  38, pax  94, gate 1]
+--- minute 10 ---
+  landing   []
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40]
+--- minute 11 ---
+  new arrival   KEE110   [sched  12, fuel  32, pax 163, gate 2]
+  landing   [KEE110/f31]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40]
+  landed        KEE110   [sched  12, fuel  31, pax 163, gate 2]
+  serviced      KEE110   [sched  12, fuel  31, pax 163, gate 2]
+--- minute 12 ---
+  new arrival   KEE111   [sched  16, fuel  15, pax  50, gate 1]
+  landing   [KEE111/f14]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42]
+  landed        KEE111   [sched  16, fuel  14, pax  50, gate 1]
+  serviced      KEE111   [sched  16, fuel  14, pax  50, gate 1]
+--- minute 13 ---
+  new arrival   KEE112   [sched  14, fuel  34, pax 146, gate 0]
+  new arrival   KEE113   [sched  16, fuel  44, pax 115, gate 3]
+  landing   [KEE112/f33 KEE113/f43]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46]
+  landed        KEE112   [sched  14, fuel  33, pax 146, gate 0]
+  serviced      KEE112   [sched  14, fuel  33, pax 146, gate 0]
+--- minute 14 ---
+  new arrival   KEE114   [sched  17, fuel   5, pax  85, gate 1]
+  new arrival   KEE115   [sched  19, fuel  45, pax 202, gate 3]
+  landing   [KEE113/f42 KEE114/f4 KEE115/f44]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44]
+  landed        KEE113   [sched  16, fuel  42, pax 115, gate 3]
+  serviced      KEE113   [sched  16, fuel  42, pax 115, gate 3]
+--- minute 15 ---
+  new arrival   KEE116   [sched  17, fuel   6, pax 160, gate 2]
+  landing   [KEE114/f3 KEE115/f43 KEE116/f5]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46]
+  landed        KEE114   [sched  17, fuel   3, pax  85, gate 1]
+  serviced      KEE114   [sched  17, fuel   3, pax  85, gate 1]
+--- minute 16 ---
+  new arrival   KEE117   [sched  18, fuel  39, pax 118, gate 0]
+  landing   [KEE115/f42 KEE116/f4 KEE117/f38]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47]
+  landed        KEE115   [sched  19, fuel  42, pax 202, gate 3]
+  serviced      KEE115   [sched  19, fuel  42, pax 202, gate 3]
+--- minute 17 ---
+  new arrival   KEE118   [sched  19, fuel  39, pax 172, gate 1]
+  new arrival   KEE119   [sched  19, fuel  13, pax 113, gate 1]
+  landing   [KEE116/f3 KEE117/f37 KEE118/f38 KEE119/f12]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49]
+  landed        KEE116   [sched  17, fuel   3, pax 160, gate 2]
+  serviced      KEE116   [sched  17, fuel   3, pax 160, gate 2]
+--- minute 18 ---
+  new arrival   KEE120   [sched  23, fuel  18, pax  94, gate 1]
+  new arrival   KEE121   [sched  19, fuel  25, pax 133, gate 2]
+  landing   [KEE117/f36 KEE118/f37 KEE119/f11 KEE120/f17 KEE121/f24]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47]
+  landed        KEE117   [sched  18, fuel  36, pax 118, gate 0]
+  serviced      KEE117   [sched  18, fuel  36, pax 118, gate 0]
+--- minute 19 ---
+  new arrival   KEE122   [sched  21, fuel  42, pax  91, gate 3]
+  landing   [KEE118/f36 KEE119/f10 KEE120/f16 KEE121/f23 KEE122/f41]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48]
+  landed        KEE118   [sched  19, fuel  36, pax 172, gate 1]
+  serviced      KEE118   [sched  19, fuel  36, pax 172, gate 1]
+--- minute 20 ---
+  new arrival   KEE123   [sched  21, fuel  29, pax 240, gate 2]
+  new arrival   KEE124   [sched  23, fuel  40, pax  85, gate 3]
+  landing   [KEE119/f9 KEE120/f15 KEE121/f22 KEE122/f40 KEE123/f28 KEE124/f39]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49]
+  landed        KEE119   [sched  19, fuel   9, pax 113, gate 1]
+  serviced      KEE119   [sched  19, fuel   9, pax 113, gate 1]
+--- minute 21 ---
+  new arrival   KEE125   [sched  21, fuel  39, pax 102, gate 0]
+  landing   [KEE120/f14 KEE121/f21 KEE122/f39 KEE123/f27 KEE124/f38 KEE125/f38]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49]
+  landed        KEE120   [sched  23, fuel  14, pax  94, gate 1]
+  serviced      KEE120   [sched  23, fuel  14, pax  94, gate 1]
+--- minute 22 ---
+  new arrival   KEE126   [sched  22, fuel  18, pax  82, gate 3]
+  landing   [KEE121/f20 KEE122/f38 KEE123/f26 KEE124/f37 KEE125/f37 KEE126/f17]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53]
+  landed        KEE121   [sched  19, fuel  20, pax 133, gate 2]
+  serviced      KEE121   [sched  19, fuel  20, pax 133, gate 2]
+--- minute 23 ---
+  landing   [KEE122/f37 KEE123/f25 KEE124/f36 KEE125/f36 KEE126/f16]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49]
+  landed        KEE122   [sched  21, fuel  37, pax  91, gate 3]
+  serviced      KEE122   [sched  21, fuel  37, pax  91, gate 3]
+--- minute 24 ---
+  landing   [KEE123/f24 KEE124/f35 KEE125/f35 KEE126/f15]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51]
+  landed        KEE123   [sched  21, fuel  24, pax 240, gate 2]
+  serviced      KEE123   [sched  21, fuel  24, pax 240, gate 2]
+--- minute 25 ---
+  landing   [KEE124/f34 KEE125/f34 KEE126/f14]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51]
+  landed        KEE124   [sched  23, fuel  34, pax  85, gate 3]
+  serviced      KEE124   [sched  23, fuel  34, pax  85, gate 3]
+--- minute 26 ---
+  new arrival   KEE127   [sched  29, fuel  40, pax 169, gate 1]
+  new arrival   KEE128   [sched  29, fuel   7, pax 240, gate 1]
+  landing   [KEE125/f33 KEE126/f13 KEE127/f39 KEE128/f6]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53]
+  landed        KEE125   [sched  21, fuel  33, pax 102, gate 0]
+  serviced      KEE125   [sched  21, fuel  33, pax 102, gate 0]
+--- minute 27 ---
+  landing   [KEE126/f12 KEE127/f38 KEE128/f5]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51]
+  landed        KEE126   [sched  22, fuel  12, pax  82, gate 3]
+  serviced      KEE126   [sched  22, fuel  12, pax  82, gate 3]
+--- minute 28 ---
+  new arrival   KEE129   [sched  31, fuel  14, pax 199, gate 0]
+  new arrival   KEE130   [sched  32, fuel  13, pax 194, gate 1]
+  landing   [KEE127/f37 KEE128/f4 KEE129/f13 KEE130/f12]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52]
+  landed        KEE127   [sched  29, fuel  37, pax 169, gate 1]
+  serviced      KEE127   [sched  29, fuel  37, pax 169, gate 1]
+--- minute 29 ---
+  landing   [KEE128/f3 KEE129/f12 KEE130/f11]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59]
+  landed        KEE128   [sched  29, fuel   3, pax 240, gate 1]
+  serviced      KEE128   [sched  29, fuel   3, pax 240, gate 1]
+--- minute 30 ---
+  landing   [KEE129/f11 KEE130/f10]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59]
+  landed        KEE129   [sched  31, fuel  11, pax 199, gate 0]
+  serviced      KEE129   [sched  31, fuel  11, pax 199, gate 0]
+--- minute 31 ---
+  landing   [KEE130/f9]
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61]
+  landed        KEE130   [sched  32, fuel   9, pax 194, gate 1]
+  serviced      KEE130   [sched  32, fuel   9, pax 194, gate 1]
+--- minute 32 ---
+  landing   []
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+--- minute 33 ---
+  landing   []
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+--- minute 34 ---
+  landing   []
+  departure [KEE101/t34 KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE101   [sched  34, fuel 180, pax 205, gate 1]
+--- minute 35 ---
+  landing   []
+  departure [KEE102/t30 KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE102   [sched  30, fuel 180, pax 149, gate 0]
+--- minute 36 ---
+  landing   []
+  departure [KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+--- minute 37 ---
+  landing   []
+  departure [KEE103/t37 KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE103   [sched  37, fuel 180, pax 125, gate 3]
+--- minute 38 ---
+  landing   []
+  departure [KEE104/t34 KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE104   [sched  34, fuel 180, pax 151, gate 0]
+--- minute 39 ---
+  landing   []
+  departure [KEE105/t39 KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE105   [sched  39, fuel 180, pax 167, gate 3]
+--- minute 40 ---
+  landing   []
+  departure [KEE106/t35 KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE106   [sched  35, fuel 180, pax  86, gate 1]
+--- minute 41 ---
+  landing   []
+  departure [KEE107/t37 KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE107   [sched  37, fuel 180, pax 141, gate 0]
+--- minute 42 ---
+  landing   []
+  departure [KEE108/t41 KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE108   [sched  41, fuel 180, pax 243, gate 0]
+--- minute 43 ---
+  landing   []
+  departure [KEE109/t40 KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE109   [sched  40, fuel 180, pax  94, gate 1]
+--- minute 44 ---
+  landing   []
+  departure [KEE110/t42 KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE110   [sched  42, fuel 180, pax 163, gate 2]
+--- minute 45 ---
+  landing   []
+  departure [KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+--- minute 46 ---
+  landing   []
+  departure [KEE111/t46 KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE111   [sched  46, fuel 180, pax  50, gate 1]
+--- minute 47 ---
+  landing   []
+  departure [KEE112/t44 KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE112   [sched  44, fuel 180, pax 146, gate 0]
+--- minute 48 ---
+  landing   []
+  departure [KEE113/t46 KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE113   [sched  46, fuel 180, pax 115, gate 3]
+--- minute 49 ---
+  landing   []
+  departure [KEE114/t47 KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE114   [sched  47, fuel 180, pax  85, gate 1]
+--- minute 50 ---
+  landing   []
+  departure [KEE115/t49 KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE115   [sched  49, fuel 180, pax 202, gate 3]
+--- minute 51 ---
+  landing   []
+  departure [KEE116/t47 KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE116   [sched  47, fuel 180, pax 160, gate 2]
+--- minute 52 ---
+  landing   []
+  departure [KEE117/t48 KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE117   [sched  48, fuel 180, pax 118, gate 0]
+--- minute 53 ---
+  landing   []
+  departure [KEE118/t49 KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE118   [sched  49, fuel 180, pax 172, gate 1]
+--- minute 54 ---
+  landing   []
+  departure [KEE119/t49 KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE119   [sched  49, fuel 180, pax 113, gate 1]
+--- minute 55 ---
+  landing   []
+  departure [KEE120/t53 KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE120   [sched  53, fuel 180, pax  94, gate 1]
+--- minute 56 ---
+  landing   []
+  departure [KEE121/t49 KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE121   [sched  49, fuel 180, pax 133, gate 2]
+--- minute 57 ---
+  landing   []
+  departure [KEE122/t51 KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE122   [sched  51, fuel 180, pax  91, gate 3]
+--- minute 58 ---
+  landing   []
+  departure [KEE123/t51 KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE123   [sched  51, fuel 180, pax 240, gate 2]
+--- minute 59 ---
+  landing   []
+  departure [KEE124/t53 KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE124   [sched  53, fuel 180, pax  85, gate 3]
+--- minute 60 ---
+  landing   []
+  departure [KEE125/t51 KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE125   [sched  51, fuel 180, pax 102, gate 0]
+--- minute 61 ---
+  landing   []
+  departure [KEE126/t52 KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE126   [sched  52, fuel 180, pax  82, gate 3]
+--- minute 62 ---
+  landing   []
+  departure [KEE127/t59 KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE127   [sched  59, fuel 180, pax 169, gate 1]
+--- minute 63 ---
+  landing   []
+  departure [KEE128/t59 KEE129/t61 KEE130/t62]
+  taken off     KEE128   [sched  59, fuel 180, pax 240, gate 1]
+--- minute 64 ---
+  landing   []
+  departure [KEE129/t61 KEE130/t62]
+  taken off     KEE129   [sched  61, fuel 180, pax 199, gate 0]
+--- minute 65 ---
+  landing   []
+  departure [KEE130/t62]
+  taken off     KEE130   [sched  62, fuel 180, pax 194, gate 1]
