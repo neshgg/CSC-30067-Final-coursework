@@ -41,22 +41,22 @@ import uk.ac.keele.csc30067.airport.legacy.LegacyInboundRecord;
  * <p>
  * TODO: acknowledgement of the use of GenAI, or statement that GenAI was not used.
  *
- * @author xxxxxxxx
+ * @author 25022852
  */
 public class MyConcurrentAirport extends ConcurrentAirport {
     private final FlightQueue landing = new ConcurrentLandingQueue(SimulationParameters.MAX_LANDING_QUEUE);
     private final FlightQueue departure = new ConcurrentDepartureQueue(SimulationParameters.MAX_DEPARTURE_QUEUE);
 
-    @Override
+        @Override
     protected Flight createLegacyFlight(LegacyInboundRecord record) {
-        // TODO (Task 1): return your flight for the record (as in MyAirport)
-        throw new UnsupportedOperationException("not implemented");
+        // Adapt incoming legacy records for the concurrent landing queue
+        return new LegacyFlight(record);
     }
 
     @Override
     protected Flight createEmergency(Flight flight) {
-        // TODO (Task 1): return the flight with emergency handling (as in MyAirport)
-        throw new UnsupportedOperationException("not implemented");
+        // Reuse the existing wrapper if emergency handling was already applied
+        return EmergencyFlight.wrap(flight);
     }
 
     @Override

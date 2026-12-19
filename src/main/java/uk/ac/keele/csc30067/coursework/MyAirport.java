@@ -25,17 +25,18 @@ public class MyAirport extends Airport {
     private final FlightQueue landing = new LandingQueue();
     private final FlightQueue departure = new DepartureQueue();
 
-    @Override
+        @Override
     protected Flight createLegacyFlight(LegacyInboundRecord record) {
-        // TODO (Task 1): return your flight for the record
-        throw new UnsupportedOperationException("not implemented");
+        // Wrap the legacy record so it can be handled like any other flight
+        return new LegacyFlight(record);
     }
 
     @Override
     protected Flight createEmergency(Flight flight) {
-        // TODO (Task 1): return the flight with emergency handling
-        throw new UnsupportedOperationException("not implemented");
+        // Avoid wrapping the same flight twice
+        return EmergencyFlight.wrap(flight);
     }
+
 
     @Override
     public FlightQueue getLandingQueue() {
