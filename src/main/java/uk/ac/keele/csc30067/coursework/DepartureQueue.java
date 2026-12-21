@@ -4,47 +4,64 @@
  * ************************/
 package uk.ac.keele.csc30067.coursework;
 
+import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
+import java.util.PriorityQueue;
 
 import uk.ac.keele.csc30067.airport.Flight;
 import uk.ac.keele.csc30067.airport.FlightQueue;
 
-// TODO: replace xxxxxxxx in the @author tag with your 8-digit Student ID
 /**
  * The departure queue (Task 2): departures are ordered by scheduled departure
  * time, then by number of passengers.
  *
- * <p>
- * Incomplete: every method throws an exception until you complete it. You
- * can change the declaration of the class, as long as it keeps its name and
- * its constructor and still implements {@link FlightQueue}.
- *
- * @author xxxxxxxx
+ * @author 25022852
  */
 public class DepartureQueue implements FlightQueue {
+    // Earlier scheduled time goes first; ties break by more passengers
+    private static final Comparator<Flight> DEPARTURE_ORDER =
+            Comparator.comparingInt(Flight::getScheduledTime)
+                    .thenComparing(Comparator.comparingInt(Flight::getPassengers).reversed());
+
+    private final PriorityQueue<Flight> queue = new PriorityQueue<>(DEPARTURE_ORDER);
 
     @Override
-    public void add(Flight flight) throws InterruptedException {
-        throw new UnsupportedOperationException("not implemented");
+    public void add(Flight flight) {
+        if (flight == null) {
+            throw new IllegalArgumentException("flight must not be null");
+        }
+        queue.add(flight);
     }
 
     @Override
-    public Flight remove() throws InterruptedException {
-        throw new UnsupportedOperationException("not implemented");
+    public Flight remove() {
+        return queue.poll();
     }
 
     @Override
     public Flight peek() {
-        throw new UnsupportedOperationException("not implemented");
+        return queue.peek();
     }
 
     @Override
     public void tick() {
-        throw new UnsupportedOperationException("not implemented");
+        // Departures are on the ground so ticking has no effect
+        for (Flight flight : queue) {
+            flight.tick();
+        }
+    }
+
+    @Override
+    public int size() {
+        return queue.size();
     }
 
     @Override
     public List<Flight> snapshot() {
-        throw new UnsupportedOperationException("not implemented");
+        // Copy and sort so the caller gets flights in exact departure order
+        List<Flight> copy = new ArrayList<>(queue);
+        copy.sort(DEPARTURE_ORDER);
+        return copy;
     }
 }

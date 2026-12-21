@@ -19,7 +19,7 @@ import uk.ac.keele.csc30067.airport.FlightQueue;
  * can change the declaration of the class, as long as it keeps its name and
  * its constructor and still implements {@link FlightQueue}.
  *
- * @author xxxxxxxx
+ * @author 25022852
  */
 public class ConcurrentLandingQueue implements FlightQueue {
 

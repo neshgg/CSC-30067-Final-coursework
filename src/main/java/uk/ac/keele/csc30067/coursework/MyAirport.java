@@ -19,7 +19,7 @@ import uk.ac.keele.csc30067.airport.legacy.LegacyInboundRecord;
  * {@link LandingQueue} and {@link DepartureQueue} and, through the two methods
  * of Task 1, your flights.
  *
- * @author xxxxxxxx
+ * @author 25022852
  */
 public class MyAirport extends Airport {
     private final FlightQueue landing = new LandingQueue();
