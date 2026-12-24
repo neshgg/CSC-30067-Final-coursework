@@ -4,24 +4,29 @@
  * ************************/
 package uk.ac.keele.csc30067.coursework;
 
+import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
+import java.util.PriorityQueue;
 
 import uk.ac.keele.csc30067.airport.Flight;
 import uk.ac.keele.csc30067.airport.FlightQueue;
 
-// TODO: replace xxxxxxxx in the @author tag with your 8-digit Student ID
 /**
  * The landing queue of the concurrent airport (Task 3): same order as the
  * {@link LandingQueue}, with limited capacity, shared by several threads.
  *
- * <p>
- * Incomplete: every method throws an exception until you complete it. You
- * can change the declaration of the class, as long as it keeps its name and
- * its constructor and still implements {@link FlightQueue}.
- *
  * @author 25022852
  */
 public class ConcurrentLandingQueue implements FlightQueue {
+    // Lowest fuel goes first; ties break by earlier scheduled time
+    private static final Comparator<Flight> LANDING_ORDER =
+            Comparator.comparingInt(Flight::getFuelRemaining)
+                    .thenComparingInt(Flight::getScheduledTime);
+
+    private final PriorityQueue<Flight> queue = new PriorityQueue<>(LANDING_ORDER);
+    private final int capacity;
+    private boolean closed = false;
 
     /**
      * Creates the queue.
@@ -29,36 +34,75 @@ public class ConcurrentLandingQueue implements FlightQueue {
      * @param capacity the maximum number of flights in the queue
      */
     public ConcurrentLandingQueue(int capacity) {
-        // TODO (Task 3)
+        if (capacity < 1) {
+            throw new IllegalArgumentException("capacity must be at least 1");
+        }
+        this.capacity = capacity;
     }
 
     @Override
-    public void add(Flight flight) throws InterruptedException {
-        throw new UnsupportedOperationException("not implemented");
+    public synchronized void add(Flight flight) throws InterruptedException {
+        if (flight == null) {
+            throw new IllegalArgumentException("flight must not be null");
+        }
+        // Wait while full unless the queue is closed
+        while (queue.size() >= capacity && !closed) {
+            wait();
+        }
+        if (closed) {
+            throw new IllegalStateException("queue is closed");
+        }
+        queue.add(flight);
+        notifyAll();
     }
 
     @Override
-    public Flight remove() throws InterruptedException {
-        throw new UnsupportedOperationException("not implemented");
+    public synchronized Flight remove() throws InterruptedException {
+        // Wait until there is a flight to take, or the queue is closed and drained
+        while (queue.isEmpty() && !closed) {
+            wait();
+        }
+        if (queue.isEmpty()) {
+            return null;
+        }
+        Flight next = queue.poll();
+        notifyAll();
+        return next;
     }
 
     @Override
-    public Flight peek() {
-        throw new UnsupportedOperationException("not implemented");
+    public synchronized Flight peek() {
+        return queue.peek();
     }
 
     @Override
-    public void tick() {
-        throw new UnsupportedOperationException("not implemented");
+    public synchronized void tick() {
+        // Tick each flight and rebuild the heap so priorities stay accurate
+        List<Flight> updated = new ArrayList<>(queue);
+        queue.clear();
+        for (Flight flight : updated) {
+            flight.tick();
+            queue.add(flight);
+        }
     }
 
     @Override
-    public void close() {
-        throw new UnsupportedOperationException("not implemented");
+    public synchronized void close() {
+        closed = true;
+        // Wake any waiting threads so they can exit cleanly
+        notifyAll();
     }
 
     @Override
-    public List<Flight> snapshot() {
-        throw new UnsupportedOperationException("not implemented");
+    public synchronized int size() {
+        return queue.size();
+    }
+
+    @Override
+    public synchronized List<Flight> snapshot() {
+        // Copy and sort so callers get flights in exact priority order
+        List<Flight> copy = new ArrayList<>(queue);
+        copy.sort(LANDING_ORDER);
+        return copy;
     }
 }
