@@ -1,0 +1,29 @@
+[33mcommit 1cf899d19f9ed384c5def5d3086d12b615408be2[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: nesh <114682962+neshgg@users.noreply.github.com>
+Date:   Wed Dec 30 16:40:14 2026 +0000
+
+    Task 4 and 5
+
+[33mcommit c7c442aeacf9d993b15e7bec7c0fff3243b8f005[m
+Author: nesh <114682962+neshgg@users.noreply.github.com>
+Date:   Thu Dec 24 14:57:10 2026 +0000
+
+    Task 3 completed
+
+[33mcommit d28b75ff7f99d977cfeae27f093b0a7f94bda9f7[m
+Author: nesh <114682962+neshgg@users.noreply.github.com>
+Date:   Mon Dec 21 19:53:02 2026 +0000
+
+    Task 2 completed
+
+[33mcommit ea29845cc68c94a8744028cb62142ffa23f41dc7[m
+Author: nesh <114682962+neshgg@users.noreply.github.com>
+Date:   Sat Dec 19 20:06:43 2026 +0000
+
+    Task 1 Tasks completed
+
+[33mcommit a93941a1710a150d0a8337c5b5cfac01a39d1a57[m[33m ([m[1;31mupstream/main[m[33m, [m[1;31mupstream/HEAD[m[33m)[m
+Author: Marco Ortolani <marco@MarcBookPro.local>
+Date:   Sat Dec 5 15:19:07 2026 +0000
+
+    Starting code
